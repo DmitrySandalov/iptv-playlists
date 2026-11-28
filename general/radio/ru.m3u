@@ -1,73 +1,96 @@
 #EXTM3U
-#EXTINF:-1,101.RU - Lullaby
-http://pub0201.101.ru:8000/stream/pro/aac/64/95
 #EXTINF:-1,101.RU - Chillout
 http://ic7.101.ru:8000/stream/trust/mp3/128/24
+#EXTINF:-1,101.RU - Lullaby
+http://pub0201.101.ru:8000/stream/pro/aac/64/95
 #EXTINF:-1,BEST FM
 http://nashe2.hostingradio.ru/best-128.mp3
 #EXTINF:-1,Business FM
 http://bfm.hostingradio.ru:8004/fm
 #EXTINF:-1,Captial FM
 http://icecast.vgtrk.cdnvideo.ru/capitalfmmp3
-#EXTINF:-1,Comedy Radio
-http://ic7.101.ru:8000/stream/air/aac/64/202
 #EXTINF:-1,Chocolate Radio
 http://choco.hostingradio.ru:10010/fm
+#EXTINF:-1,Comedy Radio
+http://pub0101.101.ru:8000/stream/reg/mp3/128/region_comedy_31
 #EXTINF:-1,DFM
 https://dfm.hostingradio.ru/dfm96.aacp
-#EXTINF:-1,DFM На рэпчике
-https://dfm-nrp.hostingradio.ru/nrp96.aacp
 #EXTINF:-1,DFM Club
 https://dfm-dfmclub.hostingradio.ru/dfmclub96.aacp
 #EXTINF:-1,DFM Deep
 https://dfm-dfmdeep.hostingradio.ru/dfmdeep96.aacp
+#EXTINF:-1,DFM Rap
+https://dfm-dfmrap.hostingradio.ru/dfmrap96.aacp
 #EXTINF:-1,DFM Russian Dance
 https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp
 #EXTINF:-1,DFM Trap
 https://dfm-dfmtrap.hostingradio.ru/dfmtrap96.aacp
 #EXTINF:-1,DFM Дискач 90-х
 https://dfm-disc90.hostingradio.ru/disc9096.aacp
-#EXTINF:-1,DFM Спокойной ночи малыши!
-https://dfm-spoknochi.hostingradio.ru/spoknochi96.aacp
 #EXTINF:-1,Heart FM
 http://gtrk22.ru:8000/HFMhigh
-#EXTINF:-1,Kids Hits
-http://kids-hits.ru/kidshits_mp3_192.m3u
 #EXTINF:-1,Kids Hits (Junior)
 http://kids-hits.ru/kids-hits-junior.m3u
+#EXTINF:-1,Kids Hits
+http://kids-hits.ru/kidshits_mp3_192.m3u
 #EXTINF:-1,Like FM
-http://pub0201.101.ru:8000/stream/air/aac/64/219
+https://pub0102.101.ru:8443/stream/reg/aac/64/region_like_tz_0
 #EXTINF:-1,Love Radio
-# http://stream.loveradio.ru/12_love_24?type=.aac&UID=1A479C57ACD09EEE3F2CBC9845C7643B
 https://air2.volna.top/LoveRadio-MSK
+#EXTINF:-1,Maximum 90
+https://maximum90.hostingradio.ru/maximum9096.aacp
 #EXTINF:-1,Maximum
 https://maximum.hostingradio.ru/maximum96.aacp
-#EXTINF:-1,Maximum Metallica
-https://metallica.hostingradio.ru/metallica96.aacp
 #EXTINF:-1,Maximum Depeche Mode
 https://depechemode.hostingradio.ru/depechemode96.aacp
-#EXTINF:-1,Maximum '90
-https://maximum90.hostingradio.ru/maximum9096.aacp
+#EXTINF:-1,Maximum Emo
+https://rusradio.hostingradio.ru/maxdark96.aacp
+#EXTINF:-1,Maximum Heavy Monday
+https://rusradio.hostingradio.ru/heavymonday96.aacp
+#EXTINF:-1,Maximum Heavy80s
+ https://rusradio.hostingradio.ru/max8096.aacp
+#EXTINF:-1,Maximum Metallica
+https://metallica.hostingradio.ru/metallica96.aacp
+#EXTINF:-1,Maximum New Russians
+https://rusradio.hostingradio.ru/maxnewrussians96.aacp
+#EXTINF:-1,Maximum Punk
+https://rusradio.hostingradio.ru/maxpunk96.aacp
 #EXTINF:-1,Maximum Rock Hits
 https://rockhits.hostingradio.ru/rockhits96.aacp
-#EXTINF:-1,Moto Radio Online (320kb)
-https://stream.motoradio.online/high-mp3
+#EXTINF:-1,Maximum Supernova
+https://hls-01-maximum.hostingradio.ru/maxunplugged/playlist.m3u8?radiostatistica=APP
+#EXTINF:-1,Maximum TOP 2024
+https://rusradio.hostingradio.ru/maxtop202496.aacp
 #EXTINF:-1,Moto Radio Online (24aac)
 https://stream.motoradio.online/low-aac
+#EXTINF:-1,Moto Radio Online (320kb)
+https://stream.motoradio.online/high-mp3
 #EXTINF:-1,Moto Radio Online (Music Only)
 https://stream.motoradio.online/lite-mp3
+#EXTINF:-1,Relax FM (Для автомобиля)
+https://srv01.gpmradio.ru/stream/trust/mp3/128/475
+#EXTINF:-1,Relax FM (Для вдохновения)
+https://srv01.gpmradio.ru/stream/trust/mp3/128/267
+#EXTINF:-1,Relax FM (Для вечера)
+https://srv12.gpmradio.ru:8443/stream/trust/mp3/128/470
+#EXTINF:-1,Relax FM (Для выходного дня)
+https://srv01.gpmradio.ru/stream/trust/mp3/128/265
+#EXTINF:-1,Relax FM (Для дома)
+https://srv01.gpmradio.ru/stream/trust/mp3/128/264
+#EXTINF:-1,Relax FM (Для малышей)
+https://srv12.gpmradio.ru:8443/stream/trust/mp3/128/462
+#EXTINF:-1,Relax FM (Для медитации)
+https://srv01.gpmradio.ru/stream/trust/mp3/128/461
+#EXTINF:-1,Relax FM (Для офиса)
+https://srv01.gpmradio.ru/stream/trust/mp3/128/267
+#EXTINF:-1,Relax FM (Для прогулок)
+https://srv01.gpmradio.ru/stream/trust/mp3/128/266
+#EXTINF:-1,Relax FM (Лёгкое пробуждение)
+https://srv01.gpmradio.ru/stream/trust/mp3/128/468
+#EXTINF:-1,Relax FM (Наедине с природой)
+https://srv01.gpmradio.ru/stream/trust/mp3/128/263
 #EXTINF:-1,Relax FM
-http://ic7.101.ru:8000/stream/air/aac/64/200
-#EXTINF:-1,Relax FM (Gold)
-http://101.ru/api/channel/getServers/266/channel/MP3/128/dataFormat/mobile
-#EXTINF:-1,Relax FM (Jazz)
-http://101.ru/api/channel/getServers/264/channel/MP3/128/dataFormat/mobile
-#EXTINF:-1,Relax FM (Latino)
-http://101.ru/api/channel/getServers/265/channel/MP3/128/dataFormat/mobile
-#EXTINF:-1,Relax FM (Life)
-http://101.ru/api/channel/getServers/267/channel/MP3/128/dataFormat/mobile
-#EXTINF:-1,Relax FM (Nature)
-http://101.ru/api/channel/getServers/263/channel/MP3/128/dataFormat/mobile
+http://pub0302.101.ru:8000/stream/trust/mp3/128/264
 #EXTINF:-1,Rock Arsenal
 https://online.rockarsenal.ru/rockarsenal_aacplus
 #EXTINF:-1,Rock FM
@@ -75,65 +98,65 @@ http://nashe2.hostingradio.ru/rock-128.mp3
 #EXTINF:-1,Romantika
 https://r2.101.ru/hls/h101.m3u8
 #EXTINF:-1,Studio 21
-http://icecast-studio21.cdnvideo.ru/S21_2
+http://icecast-studio21.cdnvideo.ru/S21cl_1r
 #EXTINF:-1,Авторадио
 http://ic4.101.ru:8000/stream/air/aac/64/100
-#EXTINF:-1,Вести FM (64kb)
-http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_64kbps
 #EXTINF:-1,Вести FM (192kb)
 http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_192kbps
+#EXTINF:-1,Вести FM (64kb)
+http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_64kbps
 #EXTINF:-1,Говорит Москва (32kb)
 http://video.govoritmoskva.ru:8880/ru32.mp3
 #EXTINF:-1,Говорит Москва (64kb)
 http://video.govoritmoskva.ru:8880/ru64.mp3
 #EXTINF:-1,Говорит Москва (96kb)
 http://govoritmoskva.ru/radio/rufm.mp3
+#EXTINF:-1,Детский Хит
+http://deti.volna.top/Deti
+#EXTINF:-1,Детское радио
+http://pub0102.101.ru:8000/stream/air/aac/64/199
 #EXTINF:-1,Джаз Филармоник Радио
 http://broad.jazz-hall.ru:8000/jphradio.mp3
-#EXTINF:-1,Дорожное Радио
-http://dor2server.streamr.ru:8000/dor_64_no
 #EXTINF:-1,Дорожное Радио (Ностальгия)
 https://hls-01-dorognoe-nostalgia.emgsound.ru/19/playlist.m3u8
 #EXTINF:-1,Дорожное Радио (Рок-клуб)
 https://hls-01-dorognoe-rock.emgsound.ru/18/playlist.m3u8
 #EXTINF:-1,Дорожное Радио (Танцпол)
 https://hls-01-dorognoedancerus.emgsound.ru/50/playlist.m3u8
-#EXTINF:-1,Европа Плюс (32kb)
-http://ep32.streamr.ru/
-#EXTINF:-1,Европа Плюс (64kb)
-http://ep64.streamr.ru/
+#EXTINF:-1,Дорожное Радио
+http://dor2server.streamr.ru:8000/dor_64_no
 #EXTINF:-1,Европа Плюс (128kb)
 http://ep128.streamr.ru/
 #EXTINF:-1,Европа Плюс (256kb)
 http://ep256.streamr.ru/
-#EXTINF:-1,Детский Хит
-http://deti.volna.top/Deti
-#EXTINF:-1,Детское радио
-http://pub0102.101.ru:8000/stream/air/aac/64/199
+#EXTINF:-1,Европа Плюс (32kb)
+http://ep32.streamr.ru/
+#EXTINF:-1,Европа Плюс (64kb)
+http://ep64.streamr.ru/
 #EXTINF:-1,ЖАРА FM
 https://hls01.zharafm.ru/hls/live.m3u8
 #EXTINF:-1,Известия
 https://hls-igi.cdnvideo.ru/igi/igi1_lq/playlist.m3u8
+#EXTINF:-1,Карнавал (128 kbps mp3)
+https://online.radiokarnaval.ru/karnaval
 #EXTINF:-1,Карнавал (24 kbps aacplus)
 https://online.radiokarnaval.ru/karnaval_aacplus
 #EXTINF:-1,Карнавал (48 kbps mp3)
 https://online.radiokarnaval.ru/karnaval48
-#EXTINF:-1,Карнавал (128 kbps mp3)
-https://online.radiokarnaval.ru/karnaval
 #EXTINF:-1,Кекс FM
 https://hls-01-keks.emgsound.ru/7/96/playlist.m3u8
+#EXTINF:-1,КоммерсантъFM (128kb)
+http://kommersant77128.streamr.ru/
 #EXTINF:-1,КоммерсантъFM (32kb)
 http://kommersant7732.streamr.ru/
 #EXTINF:-1,КоммерсантъFM (64kb)
 http://kommersant7764.streamr.ru/
-#EXTINF:-1,КоммерсантъFM (128kb)
-http://kommersant77128.streamr.ru/
+#EXTINF:-1,Комсомольская правда (128kb)
+http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3
 #EXTINF:-1,Комсомольская правда (32kb)
 http://kpradio.hostingradio.ru:8000/russia.radiokp32.mp3
 #EXTINF:-1,Комсомольская правда (64kb)
 http://kpradio.hostingradio.ru:8000/russia.radiokp64.mp3
-#EXTINF:-1,Комсомольская правда (128kb)
-http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3
 #EXTINF:-1,Лёгкое радио
 http://radio.slamfm.ru:8000/light
 #EXTINF:-1,Мегаполис FM
@@ -142,74 +165,66 @@ http://fmplay.stream:8010/megapolis-48.aac
 http://radiomv.hostingradio.ru/radiomv128.mp3
 #EXTINF:-1,Москва FM
 https://icecast-vgtrk.cdnvideo.ru/moscowfm128
-#EXTINF:-1,НАШЕ Радио (64kb)
-http://nashe64.streamr.ru
 #EXTINF:-1,НАШЕ Радио (128kb)
 http://nashe128.streamr.ru
+#EXTINF:-1,НАШЕ Радио (64kb)
+http://nashe64.streamr.ru
 #EXTINF:-1,Новое Радио
 http://icecast.newradio.cdnvideo.ru/newradio3
-#EXTINF:-1,Орфей (64kb)
-http://orfeyfm.hostingradio.ru:8034/orfeyfm64.mp3
-#EXTINF:-1,Орфей (128kb)
-http://orfeyfm.hostingradio.ru:8034/orfeyfm128.mp3
-#EXTINF:-1,Орфей (192kb)
-http://orfeyfm.hostingradio.ru:8034/orfeyfm192.mp3
 #EXTINF:-1,Питер FM
 https://piterfm-hls.cdnvideo.ru/piterfm-live/piterfm.stream/playlist.m3u8
 #EXTINF:-1,Питер FM Rock
 http://radiocast.muz-lab.ru/VTJT.mp3
-#EXTINF:-1,Радио 7 на семи холмах
-https://hls-01-radio7.emgsound.ru/13/playlist.m3u8
+#EXTINF:-1,Радио 7 на семи холмах (Наедине с музыкой)
+https://hls-01-radio7-alone.emgsound.ru/16/playlist.m3u8
 #EXTINF:-1,Радио 7 на семи холмах (Настроение любить)
 https://hls-01-radio7-love.emgsound.ru/8/playlist.m3u8
 #EXTINF:-1,Радио 7 на семи холмах (Настроение счастья)
 https://hls-01-radio7-happiness.emgsound.ru/10/128/playlist.m3u8
-#EXTINF:-1,Радио 7 на семи холмах (Наедине с музыкой)
-https://hls-01-radio7-alone.emgsound.ru/16/playlist.m3u8
-#EXTINF:-1,Радио ENERGY
-http://ic6.101.ru:8000/stream/air/aac/64/99
-#EXTINF:-1,Радио Classic
-http://cfm.jazzandclassic.ru:14536/rcstream.mp3
+#EXTINF:-1,Радио 7 на семи холмах
+https://hls-01-radio7.emgsound.ru/13/playlist.m3u8
+#EXTINF:-1,Радио Classic (Essential)
+http://cfm.jazzandclassic.ru:14536/ecstream.mp3
 #EXTINF:-1,Радио Classic (Gold)
 http://cfm.jazzandclassic.ru:14536/gcstream.mp3
 #EXTINF:-1,Радио Classic (Vocals)
 http://cfm.jazzandclassic.ru:14536/cvstream.mp3
-#EXTINF:-1,Радио Classic (Essential)
-http://cfm.jazzandclassic.ru:14536/ecstream.mp3
 #EXTINF:-1,Радио Classic (Поэзия)
 http://cfm.jazzandclassic.ru:14536/pcstream.mp3
+#EXTINF:-1,Радио Classic
+http://cfm.jazzandclassic.ru:14536/rcstream.mp3
+#EXTINF:-1,Радио ENERGY
+http://ic6.101.ru:8000/stream/air/aac/64/99
 #EXTINF:-1,Радио Jazz
 http://jazz128.streamr.ru/
 #EXTINF:-1,Радио Romantika
 http://ic6.101.ru:8000/stream/air/aac/64/101
 #EXTINF:-1,Радио Sputnik
 http://icecast-ruvr.cdnvideo.ru/rian.voicerus
-#EXTINF:-1,Радио Ваня
-https://icecast-radiovanya.cdnvideo.ru/radiovanya
-#EXTINF:-1,Радио Ваня (СПб)
-https://icecast-radiovanya.cdnvideo.ru/rv_spb
-#EXTINF:-1,Радио Ваня (Не лихие 90-е)
-https://icecast-radiovanya.cdnvideo.ru/rv_90
-#EXTINF:-1,Радио Ваня (Свежий бит)
-https://icecast-radiovanya.cdnvideo.ru/rv_hit
 #EXTINF:-1,Радио Ваня (Весёлый Dance)
 https://icecast-radiovanya.cdnvideo.ru/rv_Happy_Dance
+#EXTINF:-1,Радио Ваня (Не лихие 90-е)
+https://icecast-radiovanya.cdnvideo.ru/rv_90
 #EXTINF:-1,Радио Ваня (Олдскул)
 https://icecast-radiovanya.cdnvideo.ru/rv_retro
+#EXTINF:-1,Радио Ваня (СПб)
+https://icecast-radiovanya.cdnvideo.ru/rv_spb
+#EXTINF:-1,Радио Ваня (Свежий бит)
+https://icecast-radiovanya.cdnvideo.ru/rv_hit
+#EXTINF:-1,Радио Ваня
+https://icecast-radiovanya.cdnvideo.ru/radiovanya
 #EXTINF:-1,Радио Вера
 http://radiovera128.streamr.ru/
 #EXTINF:-1,Радио Дача
 http://stream.radiodacha.ru:9000/14_dacha_24
+#EXTINF:-1,Радио Звезда (128kb)
+https://zvezdafm.hostingradio.ru/zvezdafm128.mp3
 #EXTINF:-1,Радио Звезда (64kb)
 https://zvezdafm.hostingradio.ru/zvezdafm64.aacp
 #EXTINF:-1,Радио Звезда (96kb)
 https://zvezdafm.hostingradio.ru/zvezdafm96.aacp
-#EXTINF:-1,Радио Звезда (128kb)
-https://zvezdafm.hostingradio.ru/zvezdafm128.mp3
 #EXTINF:-1,Радио Зенит
 http://ic6.101.ru:8000/stream/trust/mp3/256/269
-#EXTINF:-1,Радио для двоих
-https://icecast-radiofortwo.cdnvideo.ru/radiofortwo
 #EXTINF:-1,Радио Книга
 http://bookradio.hostingradio.ru:8069/fm
 #EXTINF:-1,Радио Культура
@@ -220,60 +235,84 @@ http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps
 http://icecast.mirtv.cdnvideo.ru:8000/radio_mir128
 #EXTINF:-1,Радио Монте-Карло
 https://montecarlo.hostingradio.ru/montecarlo96.aacp
+#EXTINF:-1,Радио Монте-Карло Bossa nova
+https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp
 #EXTINF:-1,Радио Монте-Карло France
 https://mc-france.hostingradio.ru/france96.aacp
 #EXTINF:-1,Радио Монте-Карло Gold
 https://mc-mcgold.hostingradio.ru/mcgold96.aacp
-#EXTINF:-1,Радио Монте-Карло Песни о любви
-https://mc-pesniolyubvi.hostingradio.ru/pesniolyubvi96.aacp
-#EXTINF:-1,Радио Монте-Карло Bossa nova
-https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp
-#EXTINF:-1,Радио Монте-Карло Sweet
-https://mc-mcsweet.hostingradio.ru/mcsweet96.aacp
 #EXTINF:-1,Радио Монте-Карло Nights
 https://mc-mcnight.hostingradio.ru/mcnight96.aacp
-#EXTINF:-1,Радио Монте-Карло Музыка без слов
-https://mc-muzykabezslov.hostingradio.ru/muzykabezslov96.aacp
+#EXTINF:-1,Радио Монте-Карло Sweet
+https://mc-mcsweet.hostingradio.ru/mcsweet96.aacp
 #EXTINF:-1,Радио Монте-Карло Мировое кино
 https://mc-mirkino.hostingradio.ru/mirkino96.aacp
+#EXTINF:-1,Радио Монте-Карло Музыка без слов
+https://mc-muzykabezslov.hostingradio.ru/muzykabezslov96.aacp
+#EXTINF:-1,Радио Монте-Карло Песни о любви
+https://mc-pesniolyubvi.hostingradio.ru/pesniolyubvi96.aacp
+#EXTINF:-1,Радио Орфей (Бельканто)
+https://channels.fonotron.ru:8000/Chan_75_256.mp3
+#EXTINF:-1,Радио Орфей (Зарубежная хоровая)
+https://channels.fonotron.ru:8000/Chan_60_256.mp3
+#EXTINF:-1,Радио Орфей (Камерата)
+https://channels.fonotron.ru:8000/Chan_76_256.mp3
+#EXTINF:-1,Радио Орфей (Классика Джаза)
+https://channels.fonotron.ru:8000/Chan_12_192.mp3
+#EXTINF:-1,Радио Орфей (Классика крупных форм)
+https://channels.fonotron.ru:8000/Chan_8_192.mp3
+#EXTINF:-1,Радио Орфей (Классика музыкального кроссовера)
+https://channels.fonotron.ru:8000/Chan_6_192.mp3
+#EXTINF:-1,Радио Орфей (Популярная классика)
+https://channels.fonotron.ru:8000/Chan_72_256.mp3
+#EXTINF:-1,Радио Орфей (Русская хоровая)
+https://channels.fonotron.ru:8000/Chan_64_256.mp3
+#EXTINF:-1,Радио Орфей (Симфоническая музыка)
+https://channels.fonotron.ru:8000/Chan_74_256.mp3
+#EXTINF:-1,Радио Орфей (Хоры из опер)
+https://channels.fonotron.ru:8000/Chan_62_256.mp3
+#EXTINF:-1,Радио Орфей
+https://radiopotok1.ru/orfej
 #EXTINF:-1,Радио Петербург
 https://www.5-tv.ru/radio.mp3
 #EXTINF:-1,Радио Популярная классика FM
 https://icecast-radioclassica.cdnvideo.ru/radioclassica
-#EXTINF:-1,Радио России
-http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps
 #EXTINF:-1,Радио Рекорд
 https://hls-01-radiorecord.hostingradio.ru/record/96/playlist.m3u8
+#EXTINF:-1,Радио России
+http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps
 #EXTINF:-1,Радио Свобода
 https://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04
 #EXTINF:-1,Радио Теос
 http://stream.teos.fm:8004/mp3_hq
-#EXTINF:-1,Радио Шансон (64kb)
-http://chanson.hostingradio.ru:8041/chanson64.mp3
 #EXTINF:-1,Радио Шансон (128kb)
 http://chanson.hostingradio.ru:8041/chanson128.mp3
+#EXTINF:-1,Радио Шансон (64kb)
+http://chanson.hostingradio.ru:8041/chanson64.mp3
 #EXTINF:-1,Радио Эрмитаж
 http://hermitage.hostingradio.ru/hermitage128.mp3
-#EXTINF:-1,Радио Юность (32kb)
-http://icecast-vgtrk.cdnvideo.ru/unost_aac_32kbps
-#EXTINF:-1,Радио Юность (64kb)
-http://icecast-vgtrk.cdnvideo.ru/unost_mp3_64kbps
 #EXTINF:-1,Радио Юность (128kb)
 http://icecast-vgtrk.cdnvideo.ru/unost_mp3_128kbps
 #EXTINF:-1,Радио Юность (192kb)
 http://icecast-vgtrk.cdnvideo.ru/unost_mp3_192kbps
-#EXTINF:-1,Радонеж (32 kb)
-http://icecast.radonezh.cdnvideo.ru:8000/rad
+#EXTINF:-1,Радио Юность (32kb)
+http://icecast-vgtrk.cdnvideo.ru/unost_aac_32kbps
+#EXTINF:-1,Радио Юность (64kb)
+http://icecast-vgtrk.cdnvideo.ru/unost_mp3_64kbps
+#EXTINF:-1,Радио для двоих
+https://icecast-radiofortwo.cdnvideo.ru/radiofortwo
 #EXTINF:-1,Радонеж (128 kb)
 http://icecast.radonezh.cdnvideo.ru:8000/rad128
-#EXTINF:-1,Ретро FM (32kb)
-http://retroserver.streamr.ru:8043/retro32
-#EXTINF:-1,Ретро FM (64kb)
-http://retroserver.streamr.ru:8043/retro64
+#EXTINF:-1,Радонеж (32 kb)
+http://icecast.radonezh.cdnvideo.ru:8000/rad
 #EXTINF:-1,Ретро FM (128kb)
 http://retro128.streamr.ru/
 #EXTINF:-1,Ретро FM (256kb)
 http://retro256.streamr.ru/
+#EXTINF:-1,Ретро FM (32kb)
+http://retroserver.streamr.ru:8043/retro32
+#EXTINF:-1,Ретро FM (64kb)
+http://retroserver.streamr.ru:8043/retro64
 #EXTINF:-1,Русское Радио
 https://rusradio.hostingradio.ru/rusradio96.aacp
 #EXTINF:-1,Серебрянный Дождь
@@ -284,11 +323,11 @@ http://stream2.n340.com/13_taxi_24
 https://icecast-tvoyavolna.cdnvideo.ru/tvoyavolna
 #EXTINF:-1,Хит Фм
 https://hitfm.hostingradio.ru/hitfm96.aacp
-#EXTINF:-1,Юмор FM
-https://pub0202.101.ru:8443/stream/reg/mp3/128/region_humor_163
-#EXTINF:-1,Эльдорадио (64kb)
-http://eldoradio64.streamr.ru/
 #EXTINF:-1,Эльдорадио (128kb)
 http://eldoradio128.streamr.ru/
+#EXTINF:-1,Эльдорадио (64kb)
+http://eldoradio64.streamr.ru/
 #EXTINF:-1,Эхо Москвы
 https://i1.echofm.online:8443/stream
+#EXTINF:-1,Юмор FM
+https://pub0202.101.ru:8443/stream/reg/mp3/128/region_humor_163
